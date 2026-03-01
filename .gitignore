@@ -1,0 +1,16 @@
+# Virtual Environment
+venv/
+__pycache__/
+
+# Datasets
+data/raw/
+data/processed/
+
+# Trained Models & Scalers
+models/
+*.pkl
+*.npy
+*.pth
+
+# OS Files
+.DS_Store
