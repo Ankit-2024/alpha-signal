@@ -20,8 +20,8 @@ from src.data_processing import DataProcessor
 from src.train import ModelTrainer
 
 # --- PAGE CONFIG ---
-st.set_page_config(page_title="AlphaSignal AI", layout="wide")
-st.title("🚀 AlphaSignal: AI-Powered Hedge Fund Analyst")
+st.set_page_config(page_title="AlphaSignal: AI-Powered Stock Analyst", page_icon="📈")
+st.title("AlphaSignal: AI-Powered Stock Analyst")
 st.markdown("---")
 
 # --- MEMORY OPTIMIZATION: LOAD MODELS ONCE ---
